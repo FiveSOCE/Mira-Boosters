@@ -1,10 +1,14 @@
 # MiraBoosters
 
-MiraBoosters provides timed global and personal multiplier boosts for the Mira Paper server suite. It exposes reusable multiplier channels that other Mira plugins can consume without each plugin implementing its own booster system.
-
 ## Download
 
-[**Download MiraBoosters v0.1.1**](https://github.com/FiveSOCE/Mira-Boosters/releases/download/v0.1.2/MiraBoosters-0.1.2.jar)
+**Latest compatibility release: v0.1.2**
+
+[**Download MiraBoosters-0.1.2.jar**](https://github.com/FiveSOCE/Mira-Boosters/releases/download/v0.1.2/MiraBoosters-0.1.2.jar)
+
+[View all releases](https://github.com/FiveSOCE/Mira-Boosters/releases)
+
+MiraBoosters provides timed global and personal multiplier boosts for the Mira Paper server suite. It exposes reusable multiplier channels that other Mira plugins can consume without each plugin implementing its own booster system.
 
 ## Requirements / Dependencies
 
