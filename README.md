@@ -4,7 +4,7 @@ MiraBoosters provides timed global and personal multiplier boosts for the Mira P
 
 ## Download
 
-[**Download MiraBoosters v0.1.1**](https://github.com/FiveSOCE/Mira-Boosters/releases/download/v0.1.1/MiraBoosters-0.1.1.jar)
+[**Download MiraBoosters v0.1.1**](https://github.com/FiveSOCE/Mira-Boosters/releases/download/v0.1.2/MiraBoosters-0.1.2.jar)
 
 ## Requirements / Dependencies
 
