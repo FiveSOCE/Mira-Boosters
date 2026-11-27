@@ -51,7 +51,7 @@ public final class MiraBoostersPlugin extends JavaPlugin implements Listener, Ta
                 "Global/personal multiplier channels and per-booster stacking ready");
         if (getServer().getPluginManager().isPluginEnabled("PlaceholderAPI")) new BoosterExpansion().register();
         Bukkit.getScheduler().runTaskTimer(this, this::cleanupExpired, 1200L, 1200L);
-        getLogger().info("MiraBoosters v" + getPluginMeta().getVersion() + " enabled with " + boosters.size() + " active booster(s).");
+        getLogger().info("MiraBoosters v" + getDescription().getVersion() + " enabled with " + boosters.size() + " active booster(s).");
     }
 
     @Override
@@ -356,7 +356,7 @@ public final class MiraBoostersPlugin extends JavaPlugin implements Listener, Ta
     private final class BoosterExpansion extends PlaceholderExpansion {
         @Override public String getIdentifier() { return "miraboosters"; }
         @Override public String getAuthor() { return "FiveS"; }
-        @Override public String getVersion() { return getPluginMeta().getVersion(); }
+        @Override public String getVersion() { return getDescription().getVersion(); }
         @Override public boolean persist() { return true; }
         @Override public String onRequest(OfflinePlayer player, String params) {
             String lower = params.toLowerCase(Locale.ROOT);
