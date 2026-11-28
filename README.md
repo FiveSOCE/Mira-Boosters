@@ -1,3 +1,8 @@
+# MiraBoosters
+
+Timed global and personal multipliers for the Mira plugin ecosystem.
+
+The sections below cover version-specific downloads, dependencies, commands, permissions and plugin features for the Mira server ecosystem.
 
 ## Downloads and compatibility
 
