@@ -356,7 +356,7 @@ public final class MiraBoostersPlugin extends JavaPlugin implements Listener, Ta
     private final class BoosterExpansion extends PlaceholderExpansion {
         @Override public String getIdentifier() { return "miraboosters"; }
         @Override public String getAuthor() { return "FiveS"; }
-        @Override public String getVersion() { return getDescription().getVersion(); }
+        @Override public String getVersion() { return MiraBoostersPlugin.this.getDescription().getVersion(); }
         @Override public boolean persist() { return true; }
         @Override public String onRequest(OfflinePlayer player, String params) {
             String lower = params.toLowerCase(Locale.ROOT);
