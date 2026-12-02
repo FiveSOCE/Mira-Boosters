@@ -1,15 +1,16 @@
-name: MiraBoosters
+name: ValkyriaBoosters
+provides: [MiraBoosters]
 version: ${version}
-main: com.mira.boosters.MiraBoostersPlugin
+main: com.valkyria.boosters.ValkyriaBoostersPlugin
 api-version: '1.21'
 authors: [FiveS]
-description: Timed global and personal multipliers for the Mira plugin ecosystem.
+description: Timed global and personal multipliers for the Valkyria plugin ecosystem.
 depend: [MiraCore]
 softdepend: [PlaceholderAPI, MiraShop, MiraCrates, MiraSpawners]
 
 commands:
   booster:
-    description: View and administer MiraBoosters.
+    description: View and administer ValkyriaBoosters.
     usage: /booster <list|give|global|clear>
     aliases: [boosters]
 
@@ -18,3 +19,13 @@ permissions:
     default: true
   miraboosters.admin:
     default: op
+
+  valkyriaboosters.use:
+    default: false
+    children:
+      miraboosters.use: true
+
+  valkyriaboosters.admin:
+    default: false
+    children:
+      miraboosters.admin: true

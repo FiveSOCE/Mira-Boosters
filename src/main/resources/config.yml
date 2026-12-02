@@ -2,4 +2,4 @@ stack-mode: MULTIPLY
 max-effective-multiplier: 10.0
 broadcast-global: true
 messages:
-  prefix: '&5&lMira &8>> &r'
+  prefix: '&5&lValkyria &8>> &r'

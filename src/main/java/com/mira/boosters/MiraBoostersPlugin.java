@@ -26,7 +26,7 @@ import java.io.File;
 import java.io.IOException;
 import java.util.*;
 
-public final class MiraBoostersPlugin extends JavaPlugin implements Listener, TabExecutor, MiraBoostersApi {
+public class MiraBoostersPlugin extends JavaPlugin implements Listener, TabExecutor, MiraBoostersApi {
     private final Map<UUID, Booster> boosters = new LinkedHashMap<>();
     private MiraCore core;
     private File dataFile;
@@ -51,7 +51,7 @@ public final class MiraBoostersPlugin extends JavaPlugin implements Listener, Ta
                 "Global/personal multiplier channels and per-booster stacking ready");
         if (getServer().getPluginManager().isPluginEnabled("PlaceholderAPI")) new BoosterExpansion().register();
         Bukkit.getScheduler().runTaskTimer(this, this::cleanupExpired, 1200L, 1200L);
-        getLogger().info("MiraBoosters v" + getPluginMeta().getVersion() + " enabled with " + boosters.size() + " active booster(s).");
+        getLogger().info("ValkyriaBoosters v" + getPluginMeta().getVersion() + " enabled with " + boosters.size() + " active booster(s).");
     }
 
     @Override
@@ -234,7 +234,7 @@ public final class MiraBoostersPlugin extends JavaPlugin implements Listener, Ta
             long seconds = duration(args[3]);
             String stacking = args.length >= 5 ? args[4] : defaultMode().name();
             if (!activateGlobal(args[1], multiplier, seconds, stacking)) { msg(sender, "&cInvalid booster values."); return true; }
-            if (getConfig().getBoolean("broadcast-global", true)) Bukkit.broadcastMessage(color(getConfig().getString("messages.prefix", "&5&lMira &8>> &r") + "&6&lBOOSTER &eGlobal &f" + channel(args[1]) + " &ebooster activated at &ax" + format(multiplier) + " &efor &f" + formatDuration(seconds) + " &8[" + mode(stacking).name() + "]&e!"));
+            if (getConfig().getBoolean("broadcast-global", true)) Bukkit.broadcastMessage(color(getConfig().getString("messages.prefix", "&5&lValkyria &8>> &r") + "&6&lBOOSTER &eGlobal &f" + channel(args[1]) + " &ebooster activated at &ax" + format(multiplier) + " &efor &f" + formatDuration(seconds) + " &8[" + mode(stacking).name() + "]&e!"));
             else msg(sender, "&aGlobal booster activated.");
             return true;
         }
@@ -346,7 +346,7 @@ public final class MiraBoostersPlugin extends JavaPlugin implements Listener, Ta
     private String formatDuration(long seconds) { if (seconds >= 86400) return (seconds / 86400) + "d"; if (seconds >= 3600) return (seconds / 3600) + "h"; if (seconds >= 60) return (seconds / 60) + "m"; return Math.max(0, seconds) + "s"; }
     private String format(double value) { return String.format(Locale.US, value == Math.rint(value) ? "%.0f" : "%.2f", value); }
     private String name(UUID uuid) { String name = Bukkit.getOfflinePlayer(uuid).getName(); return name == null ? uuid.toString() : name; }
-    private void msg(CommandSender sender, String raw) { sender.sendMessage(color(getConfig().getString("messages.prefix", "&5&lMira &8>> &r") + raw)); }
+    private void msg(CommandSender sender, String raw) { sender.sendMessage(color(getConfig().getString("messages.prefix", "&5&lValkyria &8>> &r") + raw)); }
     private String color(String raw) { return ChatColor.translateAlternateColorCodes('&', raw == null ? "" : raw); }
     private static List<String> match(String prefix, Collection<String> values) { String lower = prefix.toLowerCase(Locale.ROOT); return values.stream().filter(v -> v.toLowerCase(Locale.ROOT).startsWith(lower)).sorted().toList(); }
 
